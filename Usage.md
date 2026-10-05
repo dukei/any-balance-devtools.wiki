@@ -1,1 +1,3 @@
-Welcome to the any-balance-devtools wiki!
+[[Файл конфигурации]]
+
+[[Коммандная строка]]
